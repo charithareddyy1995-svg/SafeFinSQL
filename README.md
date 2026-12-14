@@ -1,6 +1,6 @@
 # 🛡️ SafeFinSQL: Guardrailed Text-to-SQL Agent for Financial Data
 
-🔗 **Live Interactive Demo:** [Launch SafeFinSQL App](YOUR_STREAMLIT_URL_HERE)
+🔗 **Live Interactive Demo:** [Launch SafeFinSQL App](https://safefinsql.streamlit.app/)
 
 **SafeFinSQL** is a responsible, read-only Text-to-SQL AI agent built for regulated financial environments. It translates natural-language portfolio, client, and transaction risk queries into verified SQLite queries using **Abstract Syntax Tree (AST) security guardrails**, **traceback-driven self-correction**, and **step-by-step audit traces**.
 
